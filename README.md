@@ -7,7 +7,7 @@ Personal portfolio showcasing my projects, technical skills, and experience.
 
 **Tech Stack:** Next.js · React · TypeScript · SCSS
 
-- 🌐 [Live Portfolio](YOUR_PORTFOLIO_URL)
+- 🌐 [Live Portfolio](https://rajan-portfolio-nu.vercel.app/)
 
 ## Run Locally
 
