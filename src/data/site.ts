@@ -4,7 +4,7 @@ export const site = {
   email: 'rajan23081@gmail.com',
   github: 'https://github.com/iiitianrajan',
   linkedin: 'https://www.linkedin.com/in/rajan-cse',
-  resume: 'https://drive.google.com/file/d/1r9d6nJliSKGk20N9att81mstvt2bGWwc/view?usp=sharing',
+  resume: 'https://drive.google.com/file/d/1RyBX6nVH4mrR0s8td_lygdPqpvmViKYz/view?usp=sharing',
   title: 'Rajan Kumar | Full-Stack Developer & AI Engineer',
   description: 'Explore the portfolio of Rajan Kumar, a Computer Science student at IIIT Sonepat specializing in full-stack development, backend engineering, Generative AI, RAG, and Agentic AI.',
   keywords: ['Rajan Kumar','IIIT Sonepat','Full Stack Developer','AI Engineer','MERN Stack Developer','Next.js Developer','TypeScript Developer','Backend Developer','Generative AI','RAG','Agentic AI'],
